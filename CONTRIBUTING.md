@@ -17,3 +17,11 @@ Have a reference, a counterexample or a clearer example? Open an issue with the 
 - Keep longer work elsewhere. An issue can link to a proof, preprint, implementation or application. A short verified counterexample can fit in the seed.
 - Give authors, solvers and editors distinct credit. No one needs to ask before starting work. For a permanent citation, open the file on GitHub and press **y** to pin its commit.
 - An archive entry records a formulation. It does not certify priority, novelty, difficulty or open status. The founding entries were drafted by ChatGPT for Pakin’s MathSeeds project. Their citation credits the project and identifies the AI contribution.
+
+## Index a setup for the explorer
+
+Add an entry to [browser/setup.json](browser/setup.json) using the seed ID, setup family, object name, comma-separated tags and a list of short conditions. Use one space on either side of <, ≤, =, ≥ or >. Keep variable names consistent with the seed. Include restrictions from the question itself. Exclude examples, derived observations, desired conclusions and special cases offered as first steps.
+
+Use “Symmetric object” only for an explicit invariance requirement, “Symmetric domain” for a symmetric underlying domain, and “Symmetry quotient” when objects are identified under transformations. Use “Prime parameter” only if primality is required. A missing tag means no indexed requirement. It does not imply the opposite.
+
+From the repository root run `python browser/build.py` and commit the resulting index.html. Open it directly in a browser. The optional regression checks in `node browser/test.cjs` use the founding collection as a fixture. Update expected counts when extending the archive. The hosted copy needs a separate redeployment after a rebuild.

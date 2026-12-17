@@ -1,0 +1,26 @@
+{
+"MS000001":["Words","Binary word","Balance,Symmetry quotient,Parity,Run limit",[
+"m ≥ 1","count(0) = m","count(1) = m","longest run < 3","pattern length ≤ k","k = m + 1","Identify reversal and symbol exchange"]],
+"MS000002":["Graphs","Simple graph","Deletion,Undirected,Optimization",[
+"Undirected edges","No loops or repeated edges","vertices = n","vertices removed = 1","Compare distinct surviving vertices"]],
+"MS000003":["Numbers","Weighted sites","Balance,Deletion,Optimization,Normalization,Symmetric domain",[
+"m ≥ 3","1 ≤ |x|","|x| ≤ m","weight ≥ 0","total weight = 1","weighted mean = 0","sites banned = 2","banned weight = 0"]],
+"MS000004":["Orders","Permutation","Deletion,Optimization,Distinctness",[
+"labels = n","Each label occurs once","inversions ≥ 3","Only adjacent swaps","Use a shortest sorting list","omissions = 3"]],
+"MS000005":["Numbers","Marked integers","Closure,Distinctness,Optimization",[
+"0 ≤ x","x ≤ n","witness pairs ≥ 2","Each pair has distinct members","Both pairs have the same midpoint","Marks persist"]],
+"MS000006":["Words","Binary instructions","Balance,Deletion,Run limit",[
+"n > 0","0 ≤ x","x ≤ n","lower count = upper count","longest run < 3","list length ≤ 2r","2ʳ > n","Use the least eligible positive r","lost instructions ≤ 1"]],
+"MS000007":["Words","Circular signs","Balance,Symmetry quotient,Cyclic",[
+"positive signs = m","negative signs = m","Arrange on a circle","Identify rotations, reflections and global sign changes"]],
+"MS000008":["Numbers","Integer subset","Deletion,Distinctness,Optimization",[
+"n ≥ 3","0 ≤ x","x ≤ n","target ≥ 3","target ≤ 2n − 3","summands = 2","Summands are distinct","members deleted = 1"]],
+"MS000009":["Graphs","Signed tree","Undirected,Optimization,Distinctness",[
+"vertices = n","n ≥ 3","Connected undirected simple graph","No cycles","Each edge has sign +1 or −1","flipped edges = 1","Paths have distinct endpoints"]],
+"MS000010":["Orders","Linear order","Symmetry quotient,Distinctness,Local bound",[
+"n ≥ 3","labels = n","Labels are distinct","labels per report = 3","altered triples per label ≤ t","Identify reversal"]],
+"MS000011":["Polynomials","Real roots","Normalization,Distinctness,Equal values",[
+"roots = n","n ≥ 2","rᵢ < rᵢ₊₁","first root = 0","last root = 1","leading coefficient = 1","All midpoint magnitudes agree"]],
+"MS000012":["Arrays","Binary grid","Balance,Parity,Uniqueness,Deletion",[
+"rows = n","columns = n","n is even","entries are binary","ones = n²/2","Full readings uniquely determine the grid","Preserve the total number of ones"]]
+}

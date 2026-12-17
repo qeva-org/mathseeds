@@ -1,5 +1,9 @@
 # MathSeeds
 
+**[Open the Seed Explorer](https://qeva-mathseeds.kalamangaraiwa.chatgpt.site)** · [Download for offline use](https://raw.githubusercontent.com/qeva-org/mathseeds/main/index.html)
+
+Filter by mathematical assumptions, compare bounds, or [browse by setup](https://qeva-mathseeds.kalamangaraiwa.chatgpt.site/#group=family). Copy the filtered URL to share a selection. For offline use save index.html and open it in your browser.
+
 A public archive of mathematical starting points, founded by [Pakin (@Pakin-m)](https://github.com/Pakin-m).
 
 Take a definition, test a small case, change an axiom, or build a theory of your own. Anyone can work on any seed. No reservations or permission requests needed.
