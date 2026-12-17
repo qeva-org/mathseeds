@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "For a specific seed, cite its listed contributors and ID. Use this record for the archive."
+title: "MathSeeds"
+type: dataset
+authors:
+  - name: "Pakin (@Pakin-m) and MathSeeds contributors"
+repository-code: "https://github.com/qeva-org/mathseeds"
+license: CC-BY-4.0
