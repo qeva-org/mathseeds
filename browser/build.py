@@ -11,7 +11,9 @@ for file in sorted((base.parent/'seeds').glob('*/*.md')):
     assert clauses and len(clauses)==len(set(clauses)), key
     def section(name):
         return src.split('## '+name+'\n',1)[1].split('\n## ',1)[0].strip().replace('$','').replace(r'\log_2','log₂').replace(r'\sqrt n','√n').replace('^2','²').replace(r'\prod_{i=1}^n','∏ᵢ₌₁ⁿ ')
-    rows.append(dict(id=key,family=family,obj=obj,tags=tags.split(','),clauses=clauses,
+    answer = section('Answer') if '## Answer\n' in src else ''
+    assert ('## Answer\n' not in src or answer), key
+    rows.append(dict(id=key,answer=answer,family=family,obj=obj,tags=tags.split(','),clauses=clauses,
         title=src.splitlines()[0].split(' · ',1)[1],
         kind=re.search(r'\*\*Kind\*\* (\w+)',src)[1],topics=re.search(r'\*\*Topics\*\* (.+)',src)[1].strip(),
         rules=section('Rules'),example=section('Example'),question=section('Seed'),step=section('First step')))

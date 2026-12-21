@@ -1,20 +1,20 @@
 # MathSeeds
 
-**[Open the Seed Explorer](https://qeva-mathseeds.kalamangaraiwa.chatgpt.site)** · [Download for offline use](https://raw.githubusercontent.com/qeva-org/mathseeds/main/index.html)
+**[Current questions](INDEX.md#active) · [Answers and proofs](INDEX.md#answered) · [Download the latest explorer](https://raw.githubusercontent.com/qeva-org/mathseeds/main/index.html)**
 
-Filter by mathematical assumptions, compare bounds, or [browse by setup](https://qeva-mathseeds.kalamangaraiwa.chatgpt.site/#group=family). Copy the filtered URL to share a selection. For offline use save index.html and open it in your browser.
+Save index.html and open it in a browser to filter by assumptions or compare bounds. The [hosted explorer](https://qeva-mathseeds.kalamangaraiwa.chatgpt.site) is deployed separately and can lag behind this index.
 
 A public archive of mathematical starting points, founded by [Pakin (@Pakin-m)](https://github.com/Pakin-m).
 
 Take a definition, test a small case, change an axiom, or build a theory of your own. Anyone can work on any seed. No reservations or permission requests needed.
 
-**[Browse the index](INDEX.md)** · [Propose a seed](CONTRIBUTING.md) · [Copy the template](TEMPLATE.md)
+[Propose a seed](CONTRIBUTING.md) · [Copy the template](TEMPLATE.md)
 
 ## Three places to start
 
-- [Parity and words](seeds/000/MS000001.md) — Can odd/even counts distinguish two strings when neither has a run of three?
-- [Graphs after deletion](seeds/000/MS000002.md) — Can every possible neighborhood distance survive the loss of any vertex?
-- [Averages on a line](seeds/000/MS000003.md) — How much must the weights change when a single point disappears?
+- [Diagonal flips](seeds/000/MS000016.md) — Can every vertex track its target to within two diagonals at once?
+- [Parity and words](seeds/000/MS000013.md) — Are three families enough to describe every collision?
+- [Graphs after deletion](seeds/000/MS000014.md) — What fraction of the vertices can disappear while every distance survives?
 
 ## What belongs here
 

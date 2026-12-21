@@ -13,7 +13,7 @@ Have a reference, a counterexample or a clearer example? Open an issue with the 
 ## What happens next
 
 - Improve wording in place. If the question changes mathematically, give the new question its own ID and link both ways. Restate the necessary rules in each file.
-- If an answer or earlier source turns up, preserve the original question. Add a dated note with a precise citation and what it resolves. For a duplicate, keep a pointer at the old ID.
+- If an answer or earlier source turns up, preserve the original question. Add a dated note with a precise citation and what it resolves. For a complete answer, add a heading `## Answer` followed by a dated plain-text summary, then put the argument or reference under a separate heading such as `## Proof`. Move its index row to Answered. The explorer reads the summary to set the status. Keep partial results active. If a gap appears, rename the answer heading to `## Previous attempt`, explain the gap and restore the active row. For a duplicate, keep a pointer at the old ID.
 - Keep longer work elsewhere. An issue can link to a proof, preprint, implementation or application. A short verified counterexample can fit in the seed.
 - Give authors, solvers and editors distinct credit. No one needs to ask before starting work. For a permanent citation, open the file on GitHub and press **y** to pin its commit.
 - An archive entry records a formulation. It does not certify priority, novelty, difficulty or open status. The founding entries were drafted by ChatGPT for Pakin’s MathSeeds project. Their citation credits the project and identifies the AI contribution.
@@ -24,4 +24,4 @@ Add an entry to [browser/setup.json](browser/setup.json) using the seed ID, setu
 
 Use “Symmetric object” only for an explicit invariance requirement, “Symmetric domain” for a symmetric underlying domain, and “Symmetry quotient” when objects are identified under transformations. Use “Prime parameter” only if primality is required. A missing tag means no indexed requirement. It does not imply the opposite.
 
-From the repository root run `python browser/build.py` and commit the resulting index.html. Open it directly in a browser. The optional regression checks in `node browser/test.cjs` use the founding collection as a fixture. Update expected counts when extending the archive. The hosted copy needs a separate redeployment after a rebuild.
+From the repository root run `python browser/build.py` and commit the resulting index.html. Open it directly in a browser. Run `node browser/test.cjs` to check filters and status links. The comparison tests use the founding collection as a fixed fixture. The hosted copy needs a separate redeployment after a rebuild.

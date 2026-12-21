@@ -22,5 +22,13 @@
 "MS000011":["Polynomials","Real roots","Normalization,Distinctness,Equal values",[
 "roots = n","n ≥ 2","rᵢ < rᵢ₊₁","first root = 0","last root = 1","leading coefficient = 1","All midpoint magnitudes agree"]],
 "MS000012":["Arrays","Binary grid","Balance,Parity,Uniqueness,Deletion",[
-"rows = n","columns = n","n is even","entries are binary","ones = n²/2","Full readings uniquely determine the grid","Preserve the total number of ones"]]
+"rows = n","columns = n","n is even","entries are binary","ones = n²/2","Full readings uniquely determine the grid","Preserve the total number of ones"]],
+"MS000013":["Words","Pair of binary words","Balance,Symmetry quotient,Parity,Run limit,Distinctness",[
+"m ≥ 1","count(0) = m","count(1) = m","longest run < 3","pattern length ≤ m","Subsequence counts agree modulo two","Exclude words related by reversal or bit exchange or both","Identify pair exchange and simultaneous reversal or bit exchange"]],
+"MS000014":["Graphs","Simple graph","Deletion,Undirected,Optimization",[
+"Undirected edges","No loops or repeated edges","vertices = n","vertices removed ≤ t","Include zero deletions","Every surviving row distance from 0 to N occurs"]],
+"MS000015":["Polynomials","Real roots","Normalization,Distinctness,Equal values",[
+"roots = n","k ≥ 1","n ≥ k + 2","rᵢ < rᵢ₊₁","first root = 0","last root = 1","leading coefficient = 1","First k midpoint magnitudes agree","later height / first height ≥ 1","later height / first height ≤ 2"]],
+"MS000016":["Geometry","Polygon triangulations","Convexity,Distinctness,Reconfiguration",[
+"n ≥ 4","Strictly convex polygon with labeled vertices","Different endpoint triangulations","One diagonal flip per step","initial time = 0","final time = 1","Times never decrease","Shared time for every vertex"]]
 }
