@@ -40,5 +40,7 @@
 "MS000020":["Geometry","Lower distance quantile","Distinctness,Pinned distances,Ordering,Optimization",[
 "points = n","n ≥ 2","Distinct points in the Euclidean plane","Pins are the points themselves","Count each positive distance once per pin","Order counts with ties retained","δ > 0","δ ≤ 1","rank = ⌈δn⌉"]],
 "MS000021":["Numbers","Modular speeds","Prime parameter,Cyclic,Optimization",[
-"p is prime","speeds = k","k ≥ 1","All speeds nonzero modulo p","t is an integer","t ≥ 1","t ≤ p − 1","Distance to the nearest multiple of p"]]
+"p is prime","speeds = k","k ≥ 1","All speeds nonzero modulo p","t is an integer","t ≥ 1","t ≤ p − 1","Distance to the nearest multiple of p"]],
+"MS000022":["Orders","Labeled vectors","Ordering,Signs,Prefix bounds",[
+"vectors = n","n ≥ 1","d ≥ 1","Real vectors of dimension d","Euclidean length ≤ 1","Count all labeled orders equally","Choose one signing per order","Check every coordinate at every prefix"]]
 }
