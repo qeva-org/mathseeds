@@ -38,5 +38,7 @@
 "MS000019":["Geometry","Ordered pin counts","Distinctness,Pinned distances,Two sets,Ordering",[
 "targets = n","pins = n","n ≥ 2","Distinct points within each planar set","The sets may overlap","Count each positive Euclidean distance once per pin","Order counts with ties retained","Omit one smallest count from the sum"]],
 "MS000020":["Geometry","Lower distance quantile","Distinctness,Pinned distances,Ordering,Optimization",[
-"points = n","n ≥ 2","Distinct points in the Euclidean plane","Pins are the points themselves","Count each positive distance once per pin","Order counts with ties retained","δ > 0","δ ≤ 1","rank = ⌈δn⌉"]]
+"points = n","n ≥ 2","Distinct points in the Euclidean plane","Pins are the points themselves","Count each positive distance once per pin","Order counts with ties retained","δ > 0","δ ≤ 1","rank = ⌈δn⌉"]],
+"MS000021":["Numbers","Modular speeds","Prime parameter,Cyclic,Optimization",[
+"p is prime","speeds = k","k ≥ 1","All speeds nonzero modulo p","t is an integer","t ≥ 1","t ≤ p − 1","Distance to the nearest multiple of p"]]
 }
