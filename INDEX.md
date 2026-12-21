@@ -9,7 +9,6 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000004](seeds/000/MS000004.md) | A permutation with a missing swap | Direction | permutations, order |
 | [MS000005](seeds/000/MS000005.md) | When a midpoint has two parents | Question | arithmetic, closure |
 | [MS000006](seeds/000/MS000006.md) | Round trips through rounded halves | Question | dynamics, arithmetic |
-| [MS000007](seeds/000/MS000007.md) | How many cuts hide the same imbalance? | Question | discrepancy, cycles |
 | [MS000008](seeds/000/MS000008.md) | A sum that survives erasing its witnesses | Question | additive combinatorics, sets |
 | [MS000009](seeds/000/MS000009.md) | How many paths can one edge spoil? | Question | graphs, trees |
 | [MS000013](seeds/000/MS000013.md) | Three ways to hide a binary word | Conjecture | words, reconstruction, parity |
@@ -20,6 +19,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000018](seeds/000/MS000018.md) | How much can a prescribed set of observers miss? | Question | geometry, pinned distances, incidence bounds |
 | [MS000019](seeds/000/MS000019.md) | Can many scales of repeated distances coexist? | Question | geometry, pinned distances, inverse moments |
 | [MS000020](seeds/000/MS000020.md) | How fast does the distance guarantee decay for rare pins? | Question | geometry, pinned distances, number theory |
+| [MS000021](seeds/000/MS000021.md) | How much does a prime clock cost a lonely runner? | Question | number theory, coverings, lonely runner |
 
 ## Answered
 
@@ -30,6 +30,7 @@ Each link leads to the original question and a dated argument. The answers below
 | [MS000001](seeds/000/MS000001.md) | How far can parity hide a word? | Yes. Only complementary double runs can collide. |
 | [MS000002](seeds/000/MS000002.md) | Neighborhood distances after one deletion | Yes for every n ≥ 16. |
 | [MS000003](seeds/000/MS000003.md) | Repairing a missing weight | The limit is zero. |
+| [MS000007](seeds/000/MS000007.md) | How many cuts hide the same imbalance? | The deficit has order m^(1/3) (log m)^(2/3). |
 | [MS000010](seeds/000/MS000010.md) | Recovering an order from local victories | The budget is floor((n − 3)/2). |
 | [MS000011](seeds/000/MS000011.md) | A polynomial tested at its own gaps | One solution for every positive height profile, up to scale. |
 | [MS000012](seeds/000/MS000012.md) | A square grid with missing line sums | Six readings suffice and can be necessary. |
