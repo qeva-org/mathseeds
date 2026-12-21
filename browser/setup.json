@@ -30,5 +30,13 @@
 "MS000015":["Polynomials","Real roots","Normalization,Distinctness,Equal values",[
 "roots = n","k ≥ 1","n ≥ k + 2","rᵢ < rᵢ₊₁","first root = 0","last root = 1","leading coefficient = 1","First k midpoint magnitudes agree","later height / first height ≥ 1","later height / first height ≤ 2"]],
 "MS000016":["Geometry","Polygon triangulations","Convexity,Distinctness,Reconfiguration",[
-"n ≥ 4","Strictly convex polygon with labeled vertices","Different endpoint triangulations","One diagonal flip per step","initial time = 0","final time = 1","Times never decrease","Shared time for every vertex"]]
+"n ≥ 4","Strictly convex polygon with labeled vertices","Different endpoint triangulations","One diagonal flip per step","initial time = 0","final time = 1","Times never decrease","Shared time for every vertex"]],
+"MS000017":["Geometry","Planar point set","Distinctness,Pinned distances,Optimization",[
+"points = n","n ≥ 2","Distinct points in the Euclidean plane","Pins are the points themselves","Count each positive distance once per pin"]],
+"MS000018":["Geometry","Pins and targets","Distinctness,Pinned distances,Two sets",[
+"targets = n","pins = m","m ≥ 2","m ≤ n","Distinct points within each planar set","The sets may overlap","Count each positive Euclidean distance once per pin"]],
+"MS000019":["Geometry","Ordered pin counts","Distinctness,Pinned distances,Two sets,Ordering",[
+"targets = n","pins = n","n ≥ 2","Distinct points within each planar set","The sets may overlap","Count each positive Euclidean distance once per pin","Order counts with ties retained","Omit one smallest count from the sum"]],
+"MS000020":["Geometry","Lower distance quantile","Distinctness,Pinned distances,Ordering,Optimization",[
+"points = n","n ≥ 2","Distinct points in the Euclidean plane","Pins are the points themselves","Count each positive distance once per pin","Order counts with ties retained","δ > 0","δ ≤ 1","rank = ⌈δn⌉"]]
 }
