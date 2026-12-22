@@ -20,6 +20,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000022](seeds/000/MS000022.md) | How many orders can keep every signed prefix small? | Question | discrepancy, permutations, probability |
 | [MS000023](seeds/000/MS000023.md) | Do identical bases minimize the number of edge assignments? | Question | matroids, edge coloring, counting |
 | [MS000024](seeds/000/MS000024.md) | How short a period do few windows force? | Question | symbolic dynamics, pattern complexity, Nivat |
+| [MS000025](seeds/000/MS000025.md) | Does an odd number of hits cost one full barrier? | Question | discrete geometry, opaque sets, integral geometry |
 
 ## Answered
 
