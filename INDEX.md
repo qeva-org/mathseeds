@@ -6,7 +6,6 @@ These questions are being investigated. Earlier answers may exist.
 
 | ID | Title | Kind | Topics |
 | --- | --- | --- | --- |
-| [MS000004](seeds/000/MS000004.md) | A permutation with a missing swap | Direction | permutations, order |
 | [MS000008](seeds/000/MS000008.md) | A sum that survives erasing its witnesses | Question | additive combinatorics, sets |
 | [MS000009](seeds/000/MS000009.md) | How many paths can one edge spoil? | Question | graphs, trees |
 | [MS000013](seeds/000/MS000013.md) | Three ways to hide a binary word | Conjecture | words, reconstruction, parity |
@@ -20,6 +19,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000021](seeds/000/MS000021.md) | How much does a prime clock cost a lonely runner? | Question | number theory, coverings, lonely runner |
 | [MS000022](seeds/000/MS000022.md) | How many orders can keep every signed prefix small? | Question | discrepancy, permutations, probability |
 | [MS000023](seeds/000/MS000023.md) | Do identical bases minimize the number of edge assignments? | Question | matroids, edge coloring, counting |
+| [MS000024](seeds/000/MS000024.md) | How short a period do few windows force? | Question | symbolic dynamics, pattern complexity, Nivat |
 
 ## Answered
 
@@ -30,6 +30,7 @@ Each link leads to the original question and a dated argument. The answers below
 | [MS000001](seeds/000/MS000001.md) | How far can parity hide a word? | Yes. Only complementary double runs can collide. |
 | [MS000002](seeds/000/MS000002.md) | Neighborhood distances after one deletion | Yes for every n ≥ 16. |
 | [MS000003](seeds/000/MS000003.md) | Repairing a missing weight | The limit is zero. |
+| [MS000004](seeds/000/MS000004.md) | A permutation with a missing swap | Zero gap for every n ≥ 3 and every feasible omission count. |
 | [MS000005](seeds/000/MS000005.md) | When a midpoint has two parents | Exactly six for every n ≥ 9. |
 | [MS000006](seeds/000/MS000006.md) | Round trips through rounded halves | Exactly n ≥ 2. Length r + O(log r) suffices. |
 | [MS000007](seeds/000/MS000007.md) | How many cuts hide the same imbalance? | The deficit has order m^(1/3) (log m)^(2/3). |
