@@ -46,5 +46,7 @@
 "MS000023":["Graphs","Bipartite graph with bases","Bipartite,Regularity,Matroids,Counting",[
 "d ≥ 1","Finite simple bipartite graph","degree at every vertex = d","matroid rank = d","One input basis per left vertex in the same matroid","Assign each input basis bijectively to its edges","Right labels form bases","Compare with proper edge colorings using d named colors"]],
 "MS000024":["Words","Planar configuration","Periodicity,Pattern complexity,Translation",[
-"Finite alphabet","Color all of ℤ²","m ≥ 1","n ≥ 1","window width = m","window height = n","distinct translated windows ≤ mn"]]
+"Finite alphabet","Color all of ℤ²","m ≥ 1","n ≥ 1","window width = m","window height = n","distinct translated windows ≤ mn"]],
+"MS000025":["Geometry","Segment barrier","Covering,Multiplicity,Parity",[
+"k ≥ 1","k is odd","Closed unit square","Finite list of closed planar segments","Repetitions allowed","Every line meeting the square hits at least k entries","Count each entry once per line","Sum lengths with repetition"]]
 }
