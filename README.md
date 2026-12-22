@@ -13,7 +13,7 @@ Take a definition, test a small case, change an axiom, or build a theory of your
 ## Three places to start
 
 - [Diagonal flips](seeds/000/MS000016.md) — Can every vertex track its target to within two diagonals at once?
-- [Parity and words](seeds/000/MS000013.md) — Are three families enough to describe every collision?
+- [Parity and words](seeds/000/MS000013.md) — A classification of collisions using quadratically many tests.
 - [Graphs after deletion](seeds/000/MS000014.md) — What fraction of the vertices can disappear while every distance survives?
 
 ## How many distances can one point see?
