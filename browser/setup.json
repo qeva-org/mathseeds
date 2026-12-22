@@ -42,5 +42,7 @@
 "MS000021":["Numbers","Modular speeds","Prime parameter,Cyclic,Optimization",[
 "p is prime","speeds = k","k ≥ 1","All speeds nonzero modulo p","t is an integer","t ≥ 1","t ≤ p − 1","Distance to the nearest multiple of p"]],
 "MS000022":["Orders","Labeled vectors","Ordering,Signs,Prefix bounds",[
-"vectors = n","n ≥ 1","d ≥ 1","Real vectors of dimension d","Euclidean length ≤ 1","Count all labeled orders equally","Choose one signing per order","Check every coordinate at every prefix"]]
+"vectors = n","n ≥ 1","d ≥ 1","Real vectors of dimension d","Euclidean length ≤ 1","Count all labeled orders equally","Choose one signing per order","Check every coordinate at every prefix"]],
+"MS000023":["Graphs","Bipartite graph with bases","Bipartite,Regularity,Matroids,Counting",[
+"d ≥ 1","Finite simple bipartite graph","degree at every vertex = d","matroid rank = d","One input basis per left vertex in the same matroid","Assign each input basis bijectively to its edges","Right labels form bases","Compare with proper edge colorings using d named colors"]]
 }
