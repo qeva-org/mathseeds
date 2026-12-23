@@ -23,7 +23,7 @@ A **pin** is a point from which you measure distances. These questions build on 
 1. [One pin](seeds/000/MS000017.md) · Must some point see at least a constant times n / √(log n) distinct distances?
 2. [Prescribed pins](seeds/000/MS000018.md) · What if someone else picks the observers, possibly outside the target set?
 3. [All ranks together](seeds/000/MS000019.md) · Can the distance counts be small at many scales at once? Bounding one rank at a time loses a logarithmic factor.
-4. [Rare pins](seeds/000/MS000020.md) · How quickly does the guarantee weaken for the bottom fraction of observers? A modular grid rules out a uniform constant.
+4. [Rare pins](seeds/000/MS000020.md) · How quickly does the guarantee weaken for the bottom fraction of observers? A construction using number fields gives a power upper bound.
 
 ## What belongs here
 

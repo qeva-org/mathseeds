@@ -14,12 +14,13 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000017](seeds/000/MS000017.md) | Can one point see the square-grid number of distances? | Question | geometry, pinned distances |
 | [MS000018](seeds/000/MS000018.md) | How much can a prescribed set of observers miss? | Question | geometry, pinned distances, incidence bounds |
 | [MS000019](seeds/000/MS000019.md) | Can many scales of repeated distances coexist? | Question | geometry, pinned distances, inverse moments |
-| [MS000020](seeds/000/MS000020.md) | How fast does the distance guarantee decay for rare pins? | Question | geometry, pinned distances, number theory |
+| [MS000020](seeds/000/MS000020.md) | How fast does the distance guarantee decay for rare pins? | Question | geometry, pinned distances, number fields |
 | [MS000021](seeds/000/MS000021.md) | How much does a prime clock cost a lonely runner? | Question | number theory, coverings, lonely runner |
 | [MS000022](seeds/000/MS000022.md) | How many orders can keep every signed prefix small? | Question | discrepancy, permutations, probability |
 | [MS000023](seeds/000/MS000023.md) | Do identical bases minimize the number of edge assignments? | Question | matroids, edge coloring, counting |
 | [MS000024](seeds/000/MS000024.md) | How short a period do few windows force? | Question | symbolic dynamics, pattern complexity, Nivat |
 | [MS000025](seeds/000/MS000025.md) | Does an odd number of hits cost one full barrier? | Question | discrete geometry, opaque sets, integral geometry |
+| [MS000026](seeds/000/MS000026.md) | How often must a progression have a large imbalance? | Question | discrepancy, arithmetic progressions, probability |
 
 ## Answered
 
