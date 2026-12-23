@@ -50,5 +50,7 @@
 "MS000025":["Geometry","Segment barrier","Covering,Multiplicity,Parity",[
 "k ≥ 1","k is odd","Closed unit square","Finite list of closed planar segments","Repetitions allowed","Every line meeting the square hits at least k entries","Count each entry once per line","Sum lengths with repetition"]],
 "MS000026":["Numbers","Homogeneous arithmetic progression","Signs,Counting,Probability",[
-"N ≥ 1","N signs indexed from 1 through N","d ≥ 1","m ≥ 1","d and m are integers","dm ≤ N","Uniform pair (d,m)","Sum signs at d, 2d, …, md","u is an integer","u ≥ 1","u ≤ log N"]]
+"N ≥ 1","N signs indexed from 1 through N","d ≥ 1","m ≥ 1","d and m are integers","dm ≤ N","Uniform pair (d,m)","Sum signs at d, 2d, …, md","u is an integer","u ≥ 1","u ≤ log N"]],
+"MS000027":["Graphs","Subdivided tetrahedron","Bipartite,Symmetric object,Probability,Hypercontractivity",[
+"Opposite edges replaced by paths of lengths 3, 4 and 5 by pair","All path interiors distinct","Finite set of states with positive probabilities","Independent samples X and Y","W symmetric and entrywise nonnegative","Mean of each row = 1","0 ≤ E[f(X) W(X,Y) f(Y)]","E[f(X) W(X,Y) f(Y)] ≤ (E|f(X)|^(3/2))^(4/3)","Both bounds for every real function f","Independent state per vertex"]]
 }
