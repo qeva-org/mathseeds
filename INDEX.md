@@ -23,6 +23,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000026](seeds/000/MS000026.md) | How often must a progression have a large imbalance? | Question | discrepancy, arithmetic progressions, probability |
 | [MS000027](seeds/000/MS000027.md) | Can the tetrahedron deficit survive a norm bound? | Question | graph homomorphisms, Sidorenko, hypercontractivity |
 | [MS000028](seeds/000/MS000028.md) | Must two translates agree across an infinite strip? | Question | symbolic dynamics, pattern complexity, Nivat |
+| [MS000029](seeds/000/MS000029.md) | Can a fixed number of pairs match the continuous bound? | Question | additive combinatorics, convolution, postage stamps |
 
 ## Answered
 

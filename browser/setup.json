@@ -54,5 +54,7 @@
 "MS000027":["Graphs","Subdivided tetrahedron","Bipartite,Symmetric object,Probability,Hypercontractivity",[
 "Opposite edges replaced by paths of lengths 3, 4 and 5 by pair","All path interiors distinct","Finite set of states with positive probabilities","Independent samples X and Y","W symmetric and entrywise nonnegative","Mean of each row = 1","0 ≤ E[f(X) W(X,Y) f(Y)]","E[f(X) W(X,Y) f(Y)] ≤ (E|f(X)|^(3/2))^(4/3)","Both bounds for every real function f","Independent state per vertex"]],
 "MS000028":["Words","Planar configuration with no short shift","Periodicity,Pattern complexity,Translation",[
-"Finite alphabet","Color all of ℤ²","m ≥ 2","n ≥ 2","window width = m","window height = n","distinct translated windows ≤ mn","M = max(m,n)","No nonzero period of maximum norm at most M","a and b are coprime integers","|a| ≤ m − 1","|b| ≤ n − 1","H = (m − 1)|b| + (n − 1)|a|","Level j consists of points with ay − bx = j","Compare translates on levels 1 through H"]]
+"Finite alphabet","Color all of ℤ²","m ≥ 2","n ≥ 2","window width = m","window height = n","distinct translated windows ≤ mn","M = max(m,n)","No nonzero period of maximum norm at most M","a and b are coprime integers","|a| ≤ m − 1","|b| ≤ n − 1","H = (m − 1)|b| + (n − 1)|a|","Level j consists of points with ay − bx = j","Compare translates on levels 1 through H"]],
+"MS000029":["Numbers","Integer subset","Multiplicity,Distinctness,Optimization",[
+"Fixed integer r","r ≥ 1","n ≥ 2r − 1","0 ≤ x","x ≤ n","target ≥ 2r − 1","target ≤ 2n − 2r + 1","summands = 2","Summands are distinct","unordered pairs per target ≥ r","Finite nonnegative Borel measure on [0,1]","Pair mass for sums in every interval of [0,2] ≥ interval length"]]
 }
