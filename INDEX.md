@@ -22,6 +22,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000025](seeds/000/MS000025.md) | Does an odd number of hits cost one full barrier? | Question | discrete geometry, opaque sets, integral geometry |
 | [MS000026](seeds/000/MS000026.md) | How often must a progression have a large imbalance? | Question | discrepancy, arithmetic progressions, probability |
 | [MS000027](seeds/000/MS000027.md) | Can the tetrahedron deficit survive a norm bound? | Question | graph homomorphisms, Sidorenko, hypercontractivity |
+| [MS000028](seeds/000/MS000028.md) | Must two translates agree across an infinite strip? | Question | symbolic dynamics, pattern complexity, Nivat |
 
 ## Answered
 
