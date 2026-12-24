@@ -52,5 +52,7 @@
 "MS000026":["Numbers","Homogeneous arithmetic progression","Signs,Counting,Probability",[
 "N ≥ 1","N signs indexed from 1 through N","d ≥ 1","m ≥ 1","d and m are integers","dm ≤ N","Uniform pair (d,m)","Sum signs at d, 2d, …, md","u is an integer","u ≥ 1","u ≤ log N"]],
 "MS000027":["Graphs","Subdivided tetrahedron","Bipartite,Symmetric object,Probability,Hypercontractivity",[
-"Opposite edges replaced by paths of lengths 3, 4 and 5 by pair","All path interiors distinct","Finite set of states with positive probabilities","Independent samples X and Y","W symmetric and entrywise nonnegative","Mean of each row = 1","0 ≤ E[f(X) W(X,Y) f(Y)]","E[f(X) W(X,Y) f(Y)] ≤ (E|f(X)|^(3/2))^(4/3)","Both bounds for every real function f","Independent state per vertex"]]
+"Opposite edges replaced by paths of lengths 3, 4 and 5 by pair","All path interiors distinct","Finite set of states with positive probabilities","Independent samples X and Y","W symmetric and entrywise nonnegative","Mean of each row = 1","0 ≤ E[f(X) W(X,Y) f(Y)]","E[f(X) W(X,Y) f(Y)] ≤ (E|f(X)|^(3/2))^(4/3)","Both bounds for every real function f","Independent state per vertex"]],
+"MS000028":["Words","Planar configuration with no short shift","Periodicity,Pattern complexity,Translation",[
+"Finite alphabet","Color all of ℤ²","m ≥ 2","n ≥ 2","window width = m","window height = n","distinct translated windows ≤ mn","M = max(m,n)","No nonzero period of maximum norm at most M","a and b are coprime integers","|a| ≤ m − 1","|b| ≤ n − 1","H = (m − 1)|b| + (n − 1)|a|","Level j consists of points with ay − bx = j","Compare translates on levels 1 through H"]]
 }
