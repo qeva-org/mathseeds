@@ -62,5 +62,7 @@
 "MS000031":["Orders","Zero-sum list of labeled vectors","Ordering,Balance,Prefix bounds",[
 "vectors = n","n ≥ 1","d ≥ 1","Real vectors of dimension d","Euclidean length ≤ 1","Vector sum = 0","Count all labeled orders equally","Keep signs unchanged","E = sum of squared lengths","Check every coordinate at every prefix"]],
 "MS000032":["Sets","Union-closed family","Closure,Distinctness,Counting",[
-"members = m","m ≥ 2","Distinct finite sets","Used points ≥ 3","Closed under pairwise union","Empty set allowed","Frequency = fraction of members containing a point","Rank points in decreasing frequency with ties counted separately","rank = 3","L = log₂ m"]]
+"members = m","m ≥ 2","Distinct finite sets","Used points ≥ 3","Closed under pairwise union","Empty set allowed","Frequency = fraction of members containing a point","Rank points in decreasing frequency with ties counted separately","rank = 3","L = log₂ m"]],
+"MS000033":["Orders","Two orders of matroid bases","Matroids,Ordering,Reconfiguration,Counting",[
+"r ≥ 1","matroid rank = r","elements = 2r","Two disjoint bases A and B","Choose an order on each basis","Swap the two elements at each position in order","Both sets remain bases after each step","Count pairs of orders without identifying reversals"]]
 }
