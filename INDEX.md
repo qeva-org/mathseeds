@@ -9,7 +9,6 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000008](seeds/000/MS000008.md) | A sum that survives erasing its witnesses | Question | additive combinatorics, sets |
 | [MS000009](seeds/000/MS000009.md) | How many paths can one edge spoil? | Question | graphs, trees |
 | [MS000014](seeds/000/MS000014.md) | How many vertex losses can every distance survive? | Question | graphs, extremal, resilience |
-| [MS000015](seeds/000/MS000015.md) | How far can a change in height move the first root gap? | Question | polynomials, stability, asymptotics |
 | [MS000016](seeds/000/MS000016.md) | Can diagonal flips follow a straight line? | Question | geometry, triangulations, reconfiguration |
 | [MS000017](seeds/000/MS000017.md) | Can one point see the square-grid number of distances? | Question | geometry, pinned distances |
 | [MS000018](seeds/000/MS000018.md) | How much can a prescribed set of observers miss? | Question | geometry, pinned distances, incidence bounds |
@@ -45,3 +44,4 @@ Each link leads to the original question and a dated argument. The answers below
 | [MS000011](seeds/000/MS000011.md) | A polynomial tested at its own gaps | One solution for every positive height profile, up to scale. |
 | [MS000012](seeds/000/MS000012.md) | A square grid with missing line sums | Six readings suffice and can be necessary. |
 | [MS000013](seeds/000/MS000013.md) | Three ways to hide a binary word | Yes. The three families are exhaustive. Quadratically many parity tests suffice. |
+| [MS000015](seeds/000/MS000015.md) | How far can a change in height move the first root gap? | Yes. D(k) has order 1/k. |
