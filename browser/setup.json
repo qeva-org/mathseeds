@@ -64,5 +64,9 @@
 "MS000032":["Sets","Union-closed family","Closure,Distinctness,Counting",[
 "members = m","m ≥ 2","Distinct finite sets","Used points ≥ 3","Closed under pairwise union","Empty set allowed","Frequency = fraction of members containing a point","Rank points in decreasing frequency with ties counted separately","rank = 3","L = log₂ m"]],
 "MS000033":["Orders","Two orders of matroid bases","Matroids,Ordering,Reconfiguration,Counting",[
-"r ≥ 1","matroid rank = r","elements = 2r","Two disjoint bases A and B","Choose an order on each basis","Swap the two elements at each position in order","Both sets remain bases after each step","Count pairs of orders without identifying reversals"]]
+"r ≥ 1","matroid rank = r","elements = 2r","Two disjoint bases A and B","Choose an order on each basis","Swap the two elements at each position in order","Both sets remain bases after each step","Count pairs of orders without identifying reversals"]],
+"MS000034":["Numbers","Peak of a Legendre path","Prime parameter,Cyclic,Balance,Signs,Counting",[
+"p is prime","p ≡ 5 modulo 8","X < p","p ≤ 2X","Up on nonzero squares modulo p and down on nonsquares","One zero step at p","S₀ = 0","phases = p","M is the maximum height","Weight each phase by 2^(Sⱼ − M)","Average uniformly over eligible primes"]],
+"MS000035":["Numbers","Response at a specified phase","Prime parameter,Cyclic,Balance,Signs,Probability,Normalization",[
+"p is prime","p ≡ 5 modulo 8","X < p","p ≤ 2X","Uniform over eligible primes","Up on nonzero squares modulo p and down on nonsquares","One zero step at p","S₀ = 0","c = ⌊p/3⌋","dⱼ is cyclic distance to c","β > 1/4","B(k) = √k (log log(eᵉ + k))^β","Hⱼ = Sⱼ − B(dⱼ)","Normalize weights 2^(Hⱼ) to sum to one"]]
 }
