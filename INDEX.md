@@ -26,6 +26,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000030](seeds/000/MS000030.md) | Can segment counts imitate an odd number of disk hits? | Question | discrete geometry, opaque sets, discrepancy |
 | [MS000031](seeds/000/MS000031.md) | How many orders keep a zero-sum walk inside a cube? | Question | discrepancy, permutations, Steinitz |
 | [MS000032](seeds/000/MS000032.md) | How close to half is the third frequency? | Question | union-closed families, Frankl, extremal sets |
+| [MS000033](seeds/000/MS000033.md) | How many shortest ways can two bases trade places? | Question | matroids, symmetric exchange, counting |
 
 ## Answered
 
