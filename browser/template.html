@@ -24,7 +24,7 @@ main{display:grid;grid-template-columns:252px 1fr;gap:34px;padding-bottom:80px}a
 <dialog id="reader"></dialog>
 <script>
 const data=/*DATA*/;
-const $=id=>document.getElementById(id),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const $=id=>document.getElementById(id),esc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const repo='https://github.com/qeva-org/mathseeds/blob/main/seeds/';
 const list=key=>[...new Set(data.flatMap(x=>x[key]))].sort();
 const tags=['Balance','Deletion','Distinctness','Symmetric object','Symmetric domain','Symmetry quotient','Prime parameter',...list('tags').filter(x=>!['Balance','Deletion','Distinctness','Symmetry quotient','Symmetric domain'].includes(x))];
@@ -55,7 +55,7 @@ function art(x){
  let pic=({Geometry:path('M9 14L26 4L48 11L46 29L23 35Z M9 14L48 11L23 35')+dot(9,14,2)+dot(26,4,2)+dot(48,11,2)+dot(46,29,2)+dot(23,35,2),Words:[...'011010'].map((v,i)=>dot(8+i*9,v==1?12:28)+path('M'+(8+i*9)+' 16v8')).join(''),Graphs:path('M10 26L24 8L47 13L38 32L24 8M10 26L47 13')+dot(10,26)+dot(24,8)+dot(47,13)+dot(38,32),Numbers:path('M5 27H55M13 27V15M30 27V8M47 27V19')+dot(13,15)+dot(30,8)+dot(47,19),Orders:path('M6 9C26 9 29 31 54 31M6 31C26 31 29 9 54 9M6 20H54')+dot(6,9)+dot(54,31)+dot(6,31)+dot(54,9),Polynomials:path('M5 31Q15 -7 29 20T55 7M4 20H56'),Arrays:Array.from({length:12},(_,i)=>dot(13+i%4*11,9+Math.floor(i/4)*11)).join('')})[x.family]||'';
  return '<span class="tile" style="background:'+bg+';color:'+fg+'"><svg aria-hidden="true" viewBox="0 0 60 40" fill="currentColor">'+pic+'</svg></span>'
 }
-const norm=a=>a.toLowerCase().replace(/\s/g,'').replaceAll('−','-');
+const norm=a=>a.toLowerCase().replace(/\s/g,'').replace(/−/g,'-');
 function match(c,[l,o,r]){
  if(!l&&!o&&!r)return true;
  const a=c.match(/^(.+) ([<>=≤≥]) (.+)$/);
