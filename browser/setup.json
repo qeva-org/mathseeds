@@ -58,5 +58,7 @@
 "MS000029":["Numbers","Integer subset","Multiplicity,Distinctness,Optimization",[
 "Fixed integer r","r ≥ 1","n ≥ 2r − 1","0 ≤ x","x ≤ n","target ≥ 2r − 1","target ≤ 2n − 2r + 1","summands = 2","Summands are distinct","unordered pairs per target ≥ r","Finite nonnegative Borel measure on [0,1]","Pair mass for sums in every interval of [0,2] ≥ interval length"]],
 "MS000030":["Geometry","Segment counts for the unit disk","Multiplicity,Parity,Discrepancy,Symmetric domain",[
-"k ≥ 1","k is odd","Finite list of closed planar segments","Repetitions allowed","Count each entry once per line","0 ≤ θ","θ < π","p is real","Line normal (cos θ, sin θ) with offset p","Target k for |p| ≤ 1 and zero elsewhere","Integrate absolute count error over p and θ"]]
+"k ≥ 1","k is odd","Finite list of closed planar segments","Repetitions allowed","Count each entry once per line","0 ≤ θ","θ < π","p is real","Line normal (cos θ, sin θ) with offset p","Target k for |p| ≤ 1 and zero elsewhere","Integrate absolute count error over p and θ"]],
+"MS000031":["Orders","Zero-sum list of labeled vectors","Ordering,Balance,Prefix bounds",[
+"vectors = n","n ≥ 1","d ≥ 1","Real vectors of dimension d","Euclidean length ≤ 1","Vector sum = 0","Count all labeled orders equally","Keep signs unchanged","E = sum of squared lengths","Check every coordinate at every prefix"]]
 }
