@@ -25,6 +25,13 @@ A **pin** is a point from which you measure distances. These questions build on 
 3. [All ranks together](seeds/000/MS000019.md) · Can the distance counts be small at many scales at once? Bounding one rank at a time loses a logarithmic factor.
 4. [Rare pins](seeds/000/MS000020.md) · How quickly does the guarantee weaken for the bottom fraction of observers? A construction using number fields gives a power upper bound.
 
+## What changes when you shuffle a prime walk?
+
+Step up on nonzero squares modulo a prime and down on nonsquares. The counts balance exactly. Shuffling preserves that balance.
+
+- [Where the response goes](seeds/000/MS000034.md) · How many phases share the peak? A uniform shuffle gives a limiting mean of 12 for the weighted count.
+- [What keeps a pulse in place](seeds/000/MS000035.md) · A nonlinear system splits into two stable responses as its gain crosses zero. Can the arithmetic order sustain a pulse at a prescribed phase with a weaker restoring term than a shuffle needs?
+
 ## What belongs here
 
 Each seed starts from explicit rules, gives a checkable example and asks one precise question. You should be able to read it without installing anything or reading another seed. A question here may have a known answer. Please send earlier references.
