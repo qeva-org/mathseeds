@@ -60,5 +60,7 @@
 "MS000030":["Geometry","Segment counts for the unit disk","Multiplicity,Parity,Discrepancy,Symmetric domain",[
 "k ≥ 1","k is odd","Finite list of closed planar segments","Repetitions allowed","Count each entry once per line","0 ≤ θ","θ < π","p is real","Line normal (cos θ, sin θ) with offset p","Target k for |p| ≤ 1 and zero elsewhere","Integrate absolute count error over p and θ"]],
 "MS000031":["Orders","Zero-sum list of labeled vectors","Ordering,Balance,Prefix bounds",[
-"vectors = n","n ≥ 1","d ≥ 1","Real vectors of dimension d","Euclidean length ≤ 1","Vector sum = 0","Count all labeled orders equally","Keep signs unchanged","E = sum of squared lengths","Check every coordinate at every prefix"]]
+"vectors = n","n ≥ 1","d ≥ 1","Real vectors of dimension d","Euclidean length ≤ 1","Vector sum = 0","Count all labeled orders equally","Keep signs unchanged","E = sum of squared lengths","Check every coordinate at every prefix"]],
+"MS000032":["Sets","Union-closed family","Closure,Distinctness,Counting",[
+"members = m","m ≥ 2","Distinct finite sets","Used points ≥ 3","Closed under pairwise union","Empty set allowed","Frequency = fraction of members containing a point","Rank points in decreasing frequency with ties counted separately","rank = 3","L = log₂ m"]]
 }
