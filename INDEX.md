@@ -28,6 +28,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000034](seeds/000/MS000034.md) | How many phases share the peak of a prime walk? | Question | Legendre paths, localization, random walks |
 | [MS000035](seeds/000/MS000035.md) | Can a prime keep a pulse alive where shuffled steps lose it? | Question | bifurcation, character sums, iterated logarithm |
 | [MS000036](seeds/000/MS000036.md) | How much does changing the two ends cost? | Question | convolution, stability, postage stamps |
+| [MS000037](seeds/000/MS000037.md) | How far can the covering copies shrink? | Question | convex geometry, illumination, Hadwiger |
 
 ## Answered
 
