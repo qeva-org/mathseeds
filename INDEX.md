@@ -29,6 +29,8 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000035](seeds/000/MS000035.md) | Can a prime keep a pulse alive where shuffled steps lose it? | Question | bifurcation, character sums, iterated logarithm |
 | [MS000036](seeds/000/MS000036.md) | How much does changing the two ends cost? | Question | convolution, stability, postage stamps |
 | [MS000037](seeds/000/MS000037.md) | How far can the covering copies shrink? | Question | convex geometry, illumination, Hadwiger |
+| [MS000038](seeds/000/MS000038.md) | Can the chance of balancing every vertex fall below the product? | Question | discrepancy, Eulerian graphs, probability |
+| [MS000039](seeds/000/MS000039.md) | How often can a chosen diagonal hide a dependence? | Question | random matrices, singularity, resilience |
 
 ## Answered
 
