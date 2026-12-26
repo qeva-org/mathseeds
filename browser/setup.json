@@ -55,7 +55,7 @@
 "Opposite edges replaced by paths of lengths 3, 4 and 5 by pair","All path interiors distinct","Finite set of states with positive probabilities","Independent samples X and Y","W symmetric and entrywise nonnegative","Mean of each row = 1","0 ≤ E[f(X) W(X,Y) f(Y)]","E[f(X) W(X,Y) f(Y)] ≤ (E|f(X)|^(3/2))^(4/3)","Both bounds for every real function f","Independent state per vertex"]],
 "MS000028":["Words","Planar configuration with no short shift","Periodicity,Pattern complexity,Translation",[
 "Finite alphabet","Color all of ℤ²","m ≥ 2","n ≥ 2","window width = m","window height = n","distinct translated windows ≤ mn","M = max(m,n)","No nonzero period of maximum norm at most M","a and b are coprime integers","|a| ≤ m − 1","|b| ≤ n − 1","H = (m − 1)|b| + (n − 1)|a|","Level j consists of points with ay − bx = j","Compare translates on levels 1 through H"]],
-"MS000029":["Numbers","Integer subset","Multiplicity,Distinctness,Optimization",[
+"MS000029":["Numbers","Integer subset","Multiplicity,Distinctness,Optimization,Convolution",[
 "Fixed integer r","r ≥ 1","n ≥ 2r − 1","0 ≤ x","x ≤ n","target ≥ 2r − 1","target ≤ 2n − 2r + 1","summands = 2","Summands are distinct","unordered pairs per target ≥ r","Finite nonnegative Borel measure on [0,1]","Pair mass for sums in every interval of [0,2] ≥ interval length"]],
 "MS000030":["Geometry","Segment counts for the unit disk","Multiplicity,Parity,Discrepancy,Symmetric domain",[
 "k ≥ 1","k is odd","Finite list of closed planar segments","Repetitions allowed","Count each entry once per line","0 ≤ θ","θ < π","p is real","Line normal (cos θ, sin θ) with offset p","Target k for |p| ≤ 1 and zero elsewhere","Integrate absolute count error over p and θ"]],
@@ -68,5 +68,7 @@
 "MS000034":["Numbers","Peak of a Legendre path","Prime parameter,Cyclic,Balance,Signs,Counting",[
 "p is prime","p ≡ 5 modulo 8","X < p","p ≤ 2X","Up on nonzero squares modulo p and down on nonsquares","One zero step at p","S₀ = 0","phases = p","M is the maximum height","Weight each phase by 2^(Sⱼ − M)","Average uniformly over eligible primes"]],
 "MS000035":["Numbers","Response at a specified phase","Prime parameter,Cyclic,Balance,Signs,Probability,Normalization",[
-"p is prime","p ≡ 5 modulo 8","X < p","p ≤ 2X","Uniform over eligible primes","Up on nonzero squares modulo p and down on nonsquares","One zero step at p","S₀ = 0","c = ⌊p/3⌋","dⱼ is cyclic distance to c","β > 1/4","B(k) = √k (log log(eᵉ + k))^β","Hⱼ = Sⱼ − B(dⱼ)","Normalize weights 2^(Hⱼ) to sum to one"]]
+"p is prime","p ≡ 5 modulo 8","X < p","p ≤ 2X","Uniform over eligible primes","Up on nonzero squares modulo p and down on nonsquares","One zero step at p","S₀ = 0","c = ⌊p/3⌋","dⱼ is cyclic distance to c","β > 1/4","B(k) = √k (log log(eᵉ + k))^β","Hⱼ = Sⱼ − B(dⱼ)","Normalize weights 2^(Hⱼ) to sum to one"]],
+"MS000036":["Numbers","Mass distribution on an interval","Convolution,Optimization",[
+"Finite nonnegative Borel measure on [0,1]","total mass = M","Count ordered pairs by product measure","Pair mass on sums in each interval in [0,2] is at least its length","Reference density is 1/√(π min(x,1−x))","D is the integral of the absolute difference of cumulative masses"]]
 }
