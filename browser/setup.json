@@ -72,5 +72,9 @@
 "MS000036":["Numbers","Mass distribution on an interval","Convolution,Optimization",[
 "Finite nonnegative Borel measure on [0,1]","total mass = M","Count ordered pairs by product measure","Pair mass on sums in each interval in [0,2] is at least its length","Reference density is 1/√(π min(x,1−x))","D is the integral of the absolute difference of cumulative masses"]],
 "MS000037":["Geometry","Convex body","Covering,Convexity,Translation,Optimization",[
-"d ≥ 1","Compact convex set K with nonempty interior in dimension d","copies ≤ 2ᵈ","λ > 0","λ ≤ 1","Cover K by translates of λK","All copies have the same scale","s(K) is the largest possible shrinkage 1 − λ"]]
+"d ≥ 1","Compact convex set K with nonempty interior in dimension d","copies ≤ 2ᵈ","λ > 0","λ ≤ 1","Cover K by translates of λK","All copies have the same scale","s(K) is the largest possible shrinkage 1 − λ"]],
+"MS000038":["Graphs","Directed multigraph","Balance,Ordering,Probability,Prefix bounds",[
+"Finite directed graph without loops","Parallel arrows allowed","Incoming count at v = rᵥ","Outgoing count at v = rᵥ","Uniform order of labeled arrows","k ≥ 1","k is an integer","Test incoming and outgoing counts at every prefix"]],
+"MS000039":["Arrays","Sign matrix","Signs,Probability,Distinctness",[
+"rows = n","columns = n","Off-diagonal entries are independent fair signs","Choose diagonal signs after seeing all other entries","Singular over the reals","No two rows equal up to sign","No two columns equal up to sign","All conditions hold in the same completion"]]
 }
