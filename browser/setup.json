@@ -70,5 +70,7 @@
 "MS000035":["Numbers","Response at a specified phase","Prime parameter,Cyclic,Balance,Signs,Probability,Normalization",[
 "p is prime","p ≡ 5 modulo 8","X < p","p ≤ 2X","Uniform over eligible primes","Up on nonzero squares modulo p and down on nonsquares","One zero step at p","S₀ = 0","c = ⌊p/3⌋","dⱼ is cyclic distance to c","β > 1/4","B(k) = √k (log log(eᵉ + k))^β","Hⱼ = Sⱼ − B(dⱼ)","Normalize weights 2^(Hⱼ) to sum to one"]],
 "MS000036":["Numbers","Mass distribution on an interval","Convolution,Optimization",[
-"Finite nonnegative Borel measure on [0,1]","total mass = M","Count ordered pairs by product measure","Pair mass on sums in each interval in [0,2] is at least its length","Reference density is 1/√(π min(x,1−x))","D is the integral of the absolute difference of cumulative masses"]]
+"Finite nonnegative Borel measure on [0,1]","total mass = M","Count ordered pairs by product measure","Pair mass on sums in each interval in [0,2] is at least its length","Reference density is 1/√(π min(x,1−x))","D is the integral of the absolute difference of cumulative masses"]],
+"MS000037":["Geometry","Convex body","Covering,Convexity,Translation,Optimization",[
+"d ≥ 1","Compact convex set K with nonempty interior in dimension d","copies ≤ 2ᵈ","λ > 0","λ ≤ 1","Cover K by translates of λK","All copies have the same scale","s(K) is the largest possible shrinkage 1 − λ"]]
 }
