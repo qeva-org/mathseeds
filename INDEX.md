@@ -6,7 +6,6 @@ These questions are being investigated. Earlier answers may exist.
 
 | ID | Title | Kind | Topics |
 | --- | --- | --- | --- |
-| [MS000008](seeds/000/MS000008.md) | A sum that survives erasing its witnesses | Question | additive combinatorics, sets |
 | [MS000009](seeds/000/MS000009.md) | How many paths can one edge spoil? | Question | graphs, trees |
 | [MS000014](seeds/000/MS000014.md) | How many vertex losses can every distance survive? | Question | graphs, extremal, resilience |
 | [MS000016](seeds/000/MS000016.md) | Can diagonal flips follow a straight line? | Question | geometry, triangulations, reconfiguration |
@@ -22,13 +21,13 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000026](seeds/000/MS000026.md) | How often must a progression have a large imbalance? | Question | discrepancy, arithmetic progressions, probability |
 | [MS000027](seeds/000/MS000027.md) | Can the tetrahedron deficit survive a norm bound? | Question | graph homomorphisms, Sidorenko, hypercontractivity |
 | [MS000028](seeds/000/MS000028.md) | Must two translates agree across an infinite strip? | Question | symbolic dynamics, pattern complexity, Nivat |
-| [MS000029](seeds/000/MS000029.md) | Can a fixed number of pairs match the continuous bound? | Question | additive combinatorics, convolution, postage stamps |
 | [MS000030](seeds/000/MS000030.md) | Can segment counts imitate an odd number of disk hits? | Question | discrete geometry, opaque sets, discrepancy |
 | [MS000031](seeds/000/MS000031.md) | How many orders keep a zero-sum walk inside a cube? | Question | discrepancy, permutations, Steinitz |
 | [MS000032](seeds/000/MS000032.md) | How close to half is the third frequency? | Question | union-closed families, Frankl, extremal sets |
 | [MS000033](seeds/000/MS000033.md) | How many shortest ways can two bases trade places? | Question | matroids, symmetric exchange, counting |
 | [MS000034](seeds/000/MS000034.md) | How many phases share the peak of a prime walk? | Question | Legendre paths, localization, random walks |
 | [MS000035](seeds/000/MS000035.md) | Can a prime keep a pulse alive where shuffled steps lose it? | Question | bifurcation, character sums, iterated logarithm |
+| [MS000036](seeds/000/MS000036.md) | How much does changing the two ends cost? | Question | convolution, stability, postage stamps |
 
 ## Answered
 
@@ -43,8 +42,10 @@ Each link leads to the original question and a dated argument. The answers below
 | [MS000005](seeds/000/MS000005.md) | When a midpoint has two parents | Exactly six for every n ≥ 9. |
 | [MS000006](seeds/000/MS000006.md) | Round trips through rounded halves | Exactly n ≥ 2. Length r + O(log r) suffices. |
 | [MS000007](seeds/000/MS000007.md) | How many cuts hide the same imbalance? | The deficit has order m^(1/3) (log m)^(2/3). |
+| [MS000008](seeds/000/MS000008.md) | A sum that survives erasing its witnesses | Yes. The limit is 2κ, twice the continuous minimum. |
 | [MS000010](seeds/000/MS000010.md) | Recovering an order from local victories | The budget is floor((n − 3)/2). |
 | [MS000011](seeds/000/MS000011.md) | A polynomial tested at its own gaps | One solution for every positive height profile, up to scale. |
 | [MS000012](seeds/000/MS000012.md) | A square grid with missing line sums | Six readings suffice and can be necessary. |
 | [MS000013](seeds/000/MS000013.md) | Three ways to hide a binary word | Yes. The three families are exhaustive. Quadratically many parity tests suffice. |
 | [MS000015](seeds/000/MS000015.md) | How far can a change in height move the first root gap? | Yes. D(k) has order 1/k. |
+| [MS000029](seeds/000/MS000029.md) | Can a fixed number of pairs match the continuous bound? | Yes. The normalized minimum tends to κ whenever r = o(n). |
