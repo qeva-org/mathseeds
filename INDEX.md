@@ -31,6 +31,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000038](seeds/000/MS000038.md) | Can the chance of balancing every vertex fall below the product? | Question | discrepancy, Eulerian graphs, probability |
 | [MS000039](seeds/000/MS000039.md) | How often can a chosen diagonal hide a dependence? | Question | random matrices, singularity, resilience |
 | [MS000040](seeds/000/MS000040.md) | Can random rows be reweighted to make every pair fair? | Question | pairwise independence, random matrices, convex geometry |
+| [MS000041](seeds/000/MS000041.md) | Can two bases trade without reusing an order? | Question | matroids, symmetric exchange, matching |
 
 ## Answered
 
