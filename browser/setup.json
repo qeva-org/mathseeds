@@ -82,5 +82,7 @@
 "MS000041":["Orders","Matching of orders of matroid bases","Matroids,Ordering,Reconfiguration,Distinctness,Optimization",[
 "r ≥ 1","matroid rank = r","elements = 2r","Two disjoint bases A and B","Choose an order on each basis","Swap the two elements at each position in order","Both sets remain bases after each step","No order on either side used twice","M is the maximum number of retained pairs"]],
 "MS000042":["Words","Binary word on a circle","Cyclic,Pattern complexity,Translation",[
-"q ≥ 2","Positions modulo q","Marked set F","Window A","z(S) sums the roots exp(2πij/q) for j in S","z(A) ≠ 0","z(F) ≠ 0","Record A ∩ (F − t) for every shift t","Keep positions labelled"]]
+"q ≥ 2","Positions modulo q","Marked set F","Window A","z(S) sums the roots exp(2πij/q) for j in S","z(A) ≠ 0","z(F) ≠ 0","Record A ∩ (F − t) for every shift t","Keep positions labelled"]],
+"MS000043":["Geometry","Convex body with constrained translates","Covering,Convexity,Translation",[
+"d ≥ 1","Compact convex set K with nonempty interior in dimension d","Center of mass at the origin","0 < c < 1","R ≥ 1","c and R independent of K and d","ε = c/√d","copies ≤ 2ᵈ","Cover K by translates of (1 − ε)K","Every copy inside (1 + (R − 1)ε)K"]]
 }
