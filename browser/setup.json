@@ -76,5 +76,7 @@
 "MS000038":["Graphs","Directed multigraph","Balance,Ordering,Probability,Prefix bounds",[
 "Finite directed graph without loops","Parallel arrows allowed","Incoming count at v = rᵥ","Outgoing count at v = rᵥ","Uniform order of labeled arrows","k ≥ 1","k is an integer","Test incoming and outgoing counts at every prefix"]],
 "MS000039":["Arrays","Sign matrix","Signs,Probability,Distinctness",[
-"rows = n","columns = n","Off-diagonal entries are independent fair signs","Choose diagonal signs after seeing all other entries","Singular over the reals","No two rows equal up to sign","No two columns equal up to sign","All conditions hold in the same completion"]]
+"rows = n","columns = n","Off-diagonal entries are independent fair signs","Choose diagonal signs after seeing all other entries","Singular over the reals","No two rows equal up to sign","No two columns equal up to sign","All conditions hold in the same completion"]],
+"MS000040":["Arrays","Reweighted sign matrix","Signs,Probability,Balance,Optimization",[
+"rows = m","columns = n","n ≥ 2","Independent uniform sign rows","Weight repeated rows separately","Row weights ≥ 0","Total weight = 1","Weight per pattern in every pair of columns = 1/4","K > 1","K fixed","Largest weight ≤ K times smallest for finite K","No ratio constraint for infinite K","D = n(n+1)/2","m/D tends to a","a > 0"]]
 }
