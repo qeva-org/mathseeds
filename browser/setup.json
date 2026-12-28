@@ -90,5 +90,7 @@
 "MS000045":["Arrays","Reweighted sign matrix","Signs,Probability,Balance,Optimization",[
 "rows = m","columns = n","Independent uniform sign rows","Append x₀ = 1","Weight repeated rows separately","Row weights ≥ 0","Total weight = 1","K > 1","K fixed","Largest weight ≤ K times smallest for finite K","No ratio constraint for infinite K","D = n(n+1)/2","v lists all products xᵢxⱼ for 0 ≤ i < j ≤ n","θ fixed before sampling","Euclidean norm of θ = 1","Symmetric matrix with upper triangle θ and zero diagonal","Largest absolute eigenvalue tends to zero","τ ≥ 0","τ fixed","Weighted mean of v = τ√(D/m) θ","m/D tends to a","a > 0"]],
 "MS000046":["Numbers","Integer list with offsets","Counting,Optimization",[
-"N ≥ 2","Indices from 0 to N − 1","N integer readings","Integer offsets b chosen after the readings","b₀ = 0","Total variation of b ≤ N","Count equal adjusted readings at pairs i < j","Maximize the guaranteed count"]]
+"N ≥ 2","Indices from 0 to N − 1","N integer readings","Integer offsets b chosen after the readings","b₀ = 0","Total variation of b ≤ N","Count equal adjusted readings at pairs i < j","Maximize the guaranteed count"]],
+"MS000047":["Graphs","Cubic bipartite graph sequence","Bipartite,Regularity,Symmetric object,Probability",[
+"Connected simple graphs","Degree = 3","vertices = n","n tends to infinity","ε tends to zero","Absolute adjacency eigenvalues other than 3 ≤ 2√2 + ε","Fixed finite set of states with positive probabilities","W fixed, symmetric and strictly positive","Independent samples X and Y","E W(X,Y) = 1","Independent state per vertex","t averages the product of W over edges"]]
 }
