@@ -36,6 +36,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000043](seeds/000/MS000043.md) | How far must smaller copies stick out? | Question | convex geometry, illumination, Hadwiger |
 | [MS000044](seeds/000/MS000044.md) | Does skipping a random balance test help less than expected? | Question | discrepancy, Eulerian graphs, probability |
 | [MS000045](seeds/000/MS000045.md) | Can random sign rows realize prescribed pair products? | Question | random convex hulls, quadratic forms, moment matching |
+| [MS000046](seeds/000/MS000046.md) | How many equal readings survive a drifting offset? | Question | bounded variation, projections, signed paths |
 
 ## Answered
 
