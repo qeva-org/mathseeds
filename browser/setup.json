@@ -84,5 +84,7 @@
 "MS000042":["Words","Binary word on a circle","Cyclic,Pattern complexity,Translation",[
 "q ≥ 2","Positions modulo q","Marked set F","Window A","z(S) sums the roots exp(2πij/q) for j in S","z(A) ≠ 0","z(F) ≠ 0","Record A ∩ (F − t) for every shift t","Keep positions labelled"]],
 "MS000043":["Geometry","Convex body with constrained translates","Covering,Convexity,Translation",[
-"d ≥ 1","Compact convex set K with nonempty interior in dimension d","Center of mass at the origin","0 < c < 1","R ≥ 1","c and R independent of K and d","ε = c/√d","copies ≤ 2ᵈ","Cover K by translates of (1 − ε)K","Every copy inside (1 + (R − 1)ε)K"]]
+"d ≥ 1","Compact convex set K with nonempty interior in dimension d","Center of mass at the origin","0 < c < 1","R ≥ 1","c and R independent of K and d","ε = c/√d","copies ≤ 2ᵈ","Cover K by translates of (1 − ε)K","Every copy inside (1 + (R − 1)ε)K"]],
+"MS000044":["Graphs","Directed multigraph with one test omitted","Balance,Ordering,Probability,Prefix bounds",[
+"Finite directed graph without loops","vertices = n","n ≥ 1","Parallel arrows allowed","Incoming count at v = rᵥ","Outgoing count at v = rᵥ","Uniform order of labeled arrows","k ≥ 1","k is an integer","Test incoming and outgoing counts at every prefix","P is the chance all pass","Pᵥ omits the test at v","bᵥ tests only v"]]
 }

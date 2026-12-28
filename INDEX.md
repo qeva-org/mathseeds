@@ -34,6 +34,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000041](seeds/000/MS000041.md) | Can two bases trade without reusing an order? | Question | matroids, symmetric exchange, matching |
 | [MS000042](seeds/000/MS000042.md) | When must a circular window see an extra pattern? | Question | pattern complexity, roots of unity, symbolic dynamics |
 | [MS000043](seeds/000/MS000043.md) | How far must smaller copies stick out? | Question | convex geometry, illumination, Hadwiger |
+| [MS000044](seeds/000/MS000044.md) | Does skipping a random balance test help less than expected? | Question | discrepancy, Eulerian graphs, probability |
 
 ## Answered
 
