@@ -38,6 +38,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000045](seeds/000/MS000045.md) | Can random sign rows realize prescribed pair products? | Question | random convex hulls, quadratic forms, moment matching |
 | [MS000046](seeds/000/MS000046.md) | How many equal readings survive a drifting offset? | Question | bounded variation, projections, signed paths |
 | [MS000047](seeds/000/MS000047.md) | Can nearly Ramanujan graphs have an exponential Sidorenko deficit? | Question | graph homomorphisms, spectral expansion, statistical mechanics |
+| [MS000048](seeds/000/MS000048.md) | Can combining primes hide too many distances? | Question | pinned distances, inverse moments, modular arithmetic |
 
 ## Answered
 

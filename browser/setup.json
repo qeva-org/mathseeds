@@ -92,5 +92,7 @@
 "MS000046":["Numbers","Integer list with offsets","Counting,Optimization",[
 "N ≥ 2","Indices from 0 to N − 1","N integer readings","Integer offsets b chosen after the readings","b₀ = 0","Total variation of b ≤ N","Count equal adjusted readings at pairs i < j","Maximize the guaranteed count"]],
 "MS000047":["Graphs","Cubic bipartite graph sequence","Bipartite,Regularity,Symmetric object,Probability",[
-"Connected simple graphs","Degree = 3","vertices = n","n tends to infinity","ε tends to zero","Absolute adjacency eigenvalues other than 3 ≤ 2√2 + ε","Fixed finite set of states with positive probabilities","W fixed, symmetric and strictly positive","Independent samples X and Y","E W(X,Y) = 1","Independent state per vertex","t averages the product of W over edges"]]
+"Connected simple graphs","Degree = 3","vertices = n","n tends to infinity","ε tends to zero","Absolute adjacency eigenvalues other than 3 ≤ 2√2 + ε","Fixed finite set of states with positive probabilities","W fixed, symmetric and strictly positive","Independent samples X and Y","E W(X,Y) = 1","Independent state per vertex","t averages the product of W over edges"]],
+"MS000048":["Geometry","Pins and targets modulo M","Distinctness,Pinned distances,Two sets,Cyclic",[
+"M ≥ 2","Every prime factor of M is 1 modulo 4","Pairs of residues modulo M","t ≥ 1","Distinct targets = t","Distinct pins = t","Sets may overlap","m(s) counts distinct (x − a)(y − b) modulo M from pin s = (a,b) to targets (x,y), including zero when attained","B = t/M² times the sum of 1/m(s)² over pins"]]
 }
