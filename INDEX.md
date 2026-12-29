@@ -40,6 +40,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000047](seeds/000/MS000047.md) | Can nearly Ramanujan graphs have an exponential Sidorenko deficit? | Question | graph homomorphisms, spectral expansion, statistical mechanics |
 | [MS000048](seeds/000/MS000048.md) | Can combining primes hide too many distances? | Question | pinned distances, inverse moments, modular arithmetic |
 | [MS000049](seeds/000/MS000049.md) | Can random rewiring make a balanced shuffle easier? | Question | graph covers, discrepancy, probability |
+| [MS000050](seeds/000/MS000050.md) | How long can tracking vertex degrees take? | Question | triangulations, flip distance, reconfiguration |
 
 ## Answered
 
