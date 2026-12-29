@@ -98,5 +98,7 @@
 "MS000049":["Graphs","Random cover of a directed multigraph","Balance,Ordering,Probability,Prefix bounds,Permutations",[
 "Finite directed graph G without loops","Parallel arrows allowed","Incoming count at v = rᵥ","Outgoing count at v = rᵥ","k ≥ 1","k is an integer","h ≥ 2","h copies of each vertex","Independent uniform permutation per labeled arrow matches its tail copies to its head copies in H","Uniform shuffle of labeled arrows on each graph","P is the probability that every prefix imbalance at every vertex has magnitude at most k"]],
 "MS000050":["Geometry","Length of a triangulation flip path","Convexity,Distinctness,Reconfiguration,Optimization",[
-"n ≥ 4","Strictly convex polygon with labeled vertices","Different endpoint triangulations","One diagonal flip per step","initial time = 0","final time = 1","Times never decrease","Shared time for every vertex","Target diagonal counts interpolate linearly between endpoints","Absolute error at each vertex ≤ 2"]]
+"n ≥ 4","Strictly convex polygon with labeled vertices","Different endpoint triangulations","One diagonal flip per step","initial time = 0","final time = 1","Times never decrease","Shared time for every vertex","Target diagonal counts interpolate linearly between endpoints","Absolute error at each vertex ≤ 2"]],
+"MS000051":["Numbers","List of polynomial coefficients","Convolution,Optimization",[
+"n ≥ 2","n nonnegative real weights indexed from 0 to n − 1","Count ordered pairs including doubles","Each coefficient of the square from degree 0 through 2n − 2 is at least 1","b₀ = 1","bᵢ = (1 − 1/(2i)) bᵢ₋₁ for i ≥ 1","Reference weights read b inward from both ends","D is the mean absolute difference of nonempty prefix sums"]]
 }
