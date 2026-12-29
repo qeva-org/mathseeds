@@ -41,6 +41,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000048](seeds/000/MS000048.md) | Can combining primes hide too many distances? | Question | pinned distances, inverse moments, modular arithmetic |
 | [MS000049](seeds/000/MS000049.md) | Can random rewiring make a balanced shuffle easier? | Question | graph covers, discrepancy, probability |
 | [MS000050](seeds/000/MS000050.md) | How long can tracking vertex degrees take? | Question | triangulations, flip distance, reconfiguration |
+| [MS000051](seeds/000/MS000051.md) | How light can a polynomial with a full square be? | Question | polynomials, convolution, stability, postage stamps |
 
 ## Answered
 
