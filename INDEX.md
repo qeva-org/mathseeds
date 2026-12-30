@@ -44,6 +44,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000051](seeds/000/MS000051.md) | How light can a polynomial with a full square be? | Question | polynomials, convolution, stability, postage stamps |
 | [MS000052](seeds/000/MS000052.md) | Can four arrangements cover every last basis? | Question | linear algebra, Rota’s basis conjecture, coverings |
 | [MS000053](seeds/000/MS000053.md) | Can hidden coordinates erase the extra pattern? | Question | pattern complexity, finite abelian groups, roots of unity |
+| [MS000054](seeds/000/MS000054.md) | What does doubling the cover budget buy? | Question | convex geometry, covering numbers, Hadwiger |
 
 ## Answered
 
