@@ -106,5 +106,7 @@
 "MS000053":["Words","Marked subset of a finite abelian group","Pattern complexity,Translation",[
 "Finite abelian group G","q ≥ 2","Additive map φ from G onto residues modulo q","Marked set F","Window A","φ injective on A","z(S) sums exp(2πiφ(x)/q) over x in S with multiplicity","z(A) ≠ 0","z(F) ≠ 0","Record A ∩ (F − t) for every shift t in G","Keep positions labelled"]],
 "MS000054":["Geometry","Convex body with extra copies","Covering,Convexity,Translation",[
-"d ≥ 1","Compact convex set K with nonempty interior in dimension d","Integer r","0 ≤ r ≤ d − 1","copies ≤ 2ᵈ · 2ʳ","0 < λ ≤ 1","Cover K by translates of λK","All copies have the same scale","Shrinkage = 1 − λ"]]
+"d ≥ 1","Compact convex set K with nonempty interior in dimension d","Integer r","0 ≤ r ≤ d − 1","copies ≤ 2ᵈ · 2ʳ","0 < λ ≤ 1","Cover K by translates of λK","All copies have the same scale","Shrinkage = 1 − λ"]],
+"MS000055":["Numbers","Mass distribution on an interval","Convolution,Optimization",[
+"Integer h ≥ 2","Finite nonnegative Borel measure μ on [0,2]","Count ordered h-tuples by product measure","Sum mass on each interval in [0,2] or [2h − 2,2h] is at least its length","a = 1/h","Reference density is min(x,2 − x) to the power a − 1 divided by Γ(a)"]]
 }

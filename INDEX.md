@@ -45,6 +45,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000052](seeds/000/MS000052.md) | Can four arrangements cover every last basis? | Question | linear algebra, Rota’s basis conjecture, coverings |
 | [MS000053](seeds/000/MS000053.md) | Can hidden coordinates erase the extra pattern? | Question | pattern complexity, finite abelian groups, roots of unity |
 | [MS000054](seeds/000/MS000054.md) | What does doubling the cover budget buy? | Question | convex geometry, covering numbers, Hadwiger |
+| [MS000055](seeds/000/MS000055.md) | Can the two ends alone set the stamp constant? | Question | convolution, postage stamps, probability |
 
 ## Answered
 
