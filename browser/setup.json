@@ -100,5 +100,7 @@
 "MS000050":["Geometry","Length of a triangulation flip path","Convexity,Distinctness,Reconfiguration,Optimization",[
 "n ≥ 4","Strictly convex polygon with labeled vertices","Different endpoint triangulations","One diagonal flip per step","initial time = 0","final time = 1","Times never decrease","Shared time for every vertex","Target diagonal counts interpolate linearly between endpoints","Absolute error at each vertex ≤ 2"]],
 "MS000051":["Numbers","List of polynomial coefficients","Convolution,Optimization",[
-"n ≥ 2","n nonnegative real weights indexed from 0 to n − 1","Count ordered pairs including doubles","Each coefficient of the square from degree 0 through 2n − 2 is at least 1","b₀ = 1","bᵢ = (1 − 1/(2i)) bᵢ₋₁ for i ≥ 1","Reference weights read b inward from both ends","D is the mean absolute difference of nonempty prefix sums"]]
+"n ≥ 2","n nonnegative real weights indexed from 0 to n − 1","Count ordered pairs including doubles","Each coefficient of the square from degree 0 through 2n − 2 is at least 1","b₀ = 1","bᵢ = (1 − 1/(2i)) bᵢ₋₁ for i ≥ 1","Reference weights read b inward from both ends","D is the mean absolute difference of nonempty prefix sums"]],
+"MS000052":["Arrays","Rows of vector bases","Linear algebra,Ordering,Covering",[
+"n ≥ 2","Dimension = n","Any field","Each row is a basis of the same vector space","See the first n − 1 rows together","Prepare at most four arrangements by permuting within rows before seeing the last basis","Choose one listed arrangement and order the last basis after seeing it","Every column must be a basis"]]
 }
