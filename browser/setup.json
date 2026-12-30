@@ -102,5 +102,7 @@
 "MS000051":["Numbers","List of polynomial coefficients","Convolution,Optimization",[
 "n ≥ 2","n nonnegative real weights indexed from 0 to n − 1","Count ordered pairs including doubles","Each coefficient of the square from degree 0 through 2n − 2 is at least 1","b₀ = 1","bᵢ = (1 − 1/(2i)) bᵢ₋₁ for i ≥ 1","Reference weights read b inward from both ends","D is the mean absolute difference of nonempty prefix sums"]],
 "MS000052":["Arrays","Rows of vector bases","Linear algebra,Ordering,Covering",[
-"n ≥ 2","Dimension = n","Any field","Each row is a basis of the same vector space","See the first n − 1 rows together","Prepare at most four arrangements by permuting within rows before seeing the last basis","Choose one listed arrangement and order the last basis after seeing it","Every column must be a basis"]]
+"n ≥ 2","Dimension = n","Any field","Each row is a basis of the same vector space","See the first n − 1 rows together","Prepare at most four arrangements by permuting within rows before seeing the last basis","Choose one listed arrangement and order the last basis after seeing it","Every column must be a basis"]],
+"MS000053":["Words","Marked subset of a finite abelian group","Pattern complexity,Translation",[
+"Finite abelian group G","q ≥ 2","Additive map φ from G onto residues modulo q","Marked set F","Window A","φ injective on A","z(S) sums exp(2πiφ(x)/q) over x in S with multiplicity","z(A) ≠ 0","z(F) ≠ 0","Record A ∩ (F − t) for every shift t in G","Keep positions labelled"]]
 }
