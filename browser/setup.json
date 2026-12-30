@@ -104,5 +104,7 @@
 "MS000052":["Arrays","Rows of vector bases","Linear algebra,Ordering,Covering",[
 "n ≥ 2","Dimension = n","Any field","Each row is a basis of the same vector space","See the first n − 1 rows together","Prepare at most four arrangements by permuting within rows before seeing the last basis","Choose one listed arrangement and order the last basis after seeing it","Every column must be a basis"]],
 "MS000053":["Words","Marked subset of a finite abelian group","Pattern complexity,Translation",[
-"Finite abelian group G","q ≥ 2","Additive map φ from G onto residues modulo q","Marked set F","Window A","φ injective on A","z(S) sums exp(2πiφ(x)/q) over x in S with multiplicity","z(A) ≠ 0","z(F) ≠ 0","Record A ∩ (F − t) for every shift t in G","Keep positions labelled"]]
+"Finite abelian group G","q ≥ 2","Additive map φ from G onto residues modulo q","Marked set F","Window A","φ injective on A","z(S) sums exp(2πiφ(x)/q) over x in S with multiplicity","z(A) ≠ 0","z(F) ≠ 0","Record A ∩ (F − t) for every shift t in G","Keep positions labelled"]],
+"MS000054":["Geometry","Convex body with extra copies","Covering,Convexity,Translation",[
+"d ≥ 1","Compact convex set K with nonempty interior in dimension d","Integer r","0 ≤ r ≤ d − 1","copies ≤ 2ᵈ · 2ʳ","0 < λ ≤ 1","Cover K by translates of λK","All copies have the same scale","Shrinkage = 1 − λ"]]
 }
