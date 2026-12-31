@@ -46,6 +46,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000055](seeds/000/MS000055.md) | Can the two ends alone set the stamp constant? | Question | convolution, postage stamps, probability |
 | [MS000056](seeds/000/MS000056.md) | Can each trade be decoded before the next? | Question | matroids, symmetric exchange, online matching |
 | [MS000057](seeds/000/MS000057.md) | How many signings can protect every even path? | Question | trees, discrepancy, mixed strategies |
+| [MS000058](seeds/000/MS000058.md) | Can repeated factors pay for rounding a cover? | Question | convex geometry, fractional covers, Hadwiger |
 
 ## Answered
 
