@@ -110,5 +110,7 @@
 "MS000055":["Numbers","Mass distribution on an interval","Convolution,Optimization",[
 "Integer h ≥ 2","Finite nonnegative Borel measure μ on [0,2]","Count ordered h-tuples by product measure","Sum mass on each interval in [0,2] or [2h − 2,2h] is at least its length","a = 1/h","Reference density is min(x,2 − x) to the power a − 1 divided by Γ(a)"]],
 "MS000056":["Orders","Pairs of orders with matching prefixes","Matroids,Ordering,Reconfiguration,Distinctness,Optimization",[
-"r ≥ 1","matroid rank = r","elements = 2r","Two disjoint bases A and B","Choose an order on each basis","Swap the two elements at each position in order","Both sets remain bases after each step","For each k the first k entries on either side determine the first k on the other","Q is the maximum number of retained pairs","C > 1","C independent of the rank and bases"]]
+"r ≥ 1","matroid rank = r","elements = 2r","Two disjoint bases A and B","Choose an order on each basis","Swap the two elements at each position in order","Both sets remain bases after each step","For each k the first k entries on either side determine the first k on the other","Q is the maximum number of retained pairs","C > 1","C independent of the rank and bases"]],
+"MS000057":["Graphs","List of tree signings","Undirected,Balance,Probability",[
+"vertices = n","n ≥ 3","Connected undirected simple graph","No cycles","Each list entry assigns +1 or −1 to each edge","List length ≥ 1","Repeated signings allowed","Test every even path with distinct endpoints","For each tested path the fraction with sign sum zero is at least 8/27"]]
 }
