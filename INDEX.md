@@ -23,7 +23,6 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000028](seeds/000/MS000028.md) | Must two translates agree across an infinite strip? | Question | symbolic dynamics, pattern complexity, Nivat |
 | [MS000030](seeds/000/MS000030.md) | Can segment counts imitate an odd number of disk hits? | Question | discrete geometry, opaque sets, discrepancy |
 | [MS000031](seeds/000/MS000031.md) | How many orders keep a zero-sum walk inside a cube? | Question | discrepancy, permutations, Steinitz |
-| [MS000033](seeds/000/MS000033.md) | How many shortest ways can two bases trade places? | Question | matroids, symmetric exchange, counting |
 | [MS000034](seeds/000/MS000034.md) | How many phases share the peak of a prime walk? | Question | Legendre paths, localization, random walks |
 | [MS000035](seeds/000/MS000035.md) | Can a prime keep a pulse alive where shuffled steps lose it? | Question | bifurcation, character sums, iterated logarithm |
 | [MS000036](seeds/000/MS000036.md) | How much does changing the two ends cost? | Question | convolution, stability, postage stamps |
@@ -31,7 +30,6 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000038](seeds/000/MS000038.md) | Can the chance of balancing every vertex fall below the product? | Question | discrepancy, Eulerian graphs, probability |
 | [MS000039](seeds/000/MS000039.md) | How often can a chosen diagonal hide a dependence? | Question | random matrices, singularity, resilience |
 | [MS000040](seeds/000/MS000040.md) | Can random rows be reweighted to make every pair fair? | Question | pairwise independence, random matrices, convex geometry |
-| [MS000041](seeds/000/MS000041.md) | Can two bases trade without reusing an order? | Question | matroids, symmetric exchange, matching |
 | [MS000042](seeds/000/MS000042.md) | When must a circular window see an extra pattern? | Question | pattern complexity, roots of unity, symbolic dynamics |
 | [MS000043](seeds/000/MS000043.md) | How far must smaller copies stick out? | Question | convex geometry, illumination, Hadwiger |
 | [MS000044](seeds/000/MS000044.md) | Does skipping a random balance test help less than expected? | Question | discrepancy, Eulerian graphs, probability |
@@ -46,6 +44,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000053](seeds/000/MS000053.md) | Can hidden coordinates erase the extra pattern? | Question | pattern complexity, finite abelian groups, roots of unity |
 | [MS000054](seeds/000/MS000054.md) | What does doubling the cover budget buy? | Question | convex geometry, covering numbers, Hadwiger |
 | [MS000055](seeds/000/MS000055.md) | Can the two ends alone set the stamp constant? | Question | convolution, postage stamps, probability |
+| [MS000056](seeds/000/MS000056.md) | Can each trade be decoded before the next? | Question | matroids, symmetric exchange, online matching |
 
 ## Answered
 
@@ -68,3 +67,5 @@ Each link leads to the original question and a dated argument. The answers below
 | [MS000015](seeds/000/MS000015.md) | How far can a change in height move the first root gap? | Yes. D(k) has order 1/k. |
 | [MS000029](seeds/000/MS000029.md) | Can a fixed number of pairs match the continuous bound? | Yes. The normalized minimum tends to κ whenever r = o(n). |
 | [MS000032](seeds/000/MS000032.md) | How close to half is the third frequency? | No. A recursive family makes L⁴(1/2 − p₃) unbounded. |
+| [MS000033](seeds/000/MS000033.md) | How many shortest ways can two bases trade places? | No. Joining h copies gives (4h + 1)! / 3ʰ successes. |
+| [MS000041](seeds/000/MS000041.md) | Can two bases trade without reusing an order? | No. Even all 40,320 successes in rank nine fall short. |
