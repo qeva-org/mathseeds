@@ -114,5 +114,7 @@
 "MS000057":["Graphs","List of tree signings","Undirected,Balance,Probability",[
 "vertices = n","n ≥ 3","Connected undirected simple graph","No cycles","Each list entry assigns +1 or −1 to each edge","List length ≥ 1","Repeated signings allowed","Test every even path with distinct endpoints","For each tested path the fraction with sign sum zero is at least 8/27"]],
 "MS000058":["Geometry","Cartesian power of a convex body","Covering,Convexity,Translation",[
-"d ≥ 1","Compact convex set K with nonempty interior in dimension d","Center of mass at the origin","Integer h ≥ 1","h ≥ C log(d + 1)","C > 0","0 < c < 1","R ≥ 1","c, C and R absolute","ε = c/√d","copies ≤ 2^(dh)","Cover the Cartesian power Kʰ by translates of (1 − ε)Kʰ","Each factor translation is εp with p in RK"]]
+"d ≥ 1","Compact convex set K with nonempty interior in dimension d","Center of mass at the origin","Integer h ≥ 1","h ≥ C log(d + 1)","C > 0","0 < c < 1","R ≥ 1","c, C and R absolute","ε = c/√d","copies ≤ 2^(dh)","Cover the Cartesian power Kʰ by translates of (1 − ε)Kʰ","Each factor translation is εp with p in RK"]],
+"MS000059":["Graphs","Sequence of directed multigraphs","Balance,Ordering,Probability,Prefix bounds",[
+"Fixed integers D and k","D > k","k ≥ 1","Finite directed graphs without loops","Labeled parallel arrows allowed","Vertex count n tends to infinity","Incoming count at v = rᵥ","Outgoing count at v = rᵥ","rᵥ ≤ D","Uniform shuffle of labeled arrows","Every prefix imbalance at each vertex has magnitude at most k to pass","Z is joint success probability divided by the product of individual probabilities","For cycles keep vertices with rᵥ > k and all arrows between them","Count simple cycles ignoring direction and retaining multiplicity including parallel pairs"]]
 }
