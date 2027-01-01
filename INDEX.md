@@ -38,7 +38,6 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000047](seeds/000/MS000047.md) | Can nearly Ramanujan graphs have an exponential Sidorenko deficit? | Question | graph homomorphisms, spectral expansion, statistical mechanics |
 | [MS000048](seeds/000/MS000048.md) | Can combining primes hide too many distances? | Question | pinned distances, inverse moments, modular arithmetic |
 | [MS000049](seeds/000/MS000049.md) | Can random rewiring make a balanced shuffle easier? | Question | graph covers, discrepancy, probability |
-| [MS000050](seeds/000/MS000050.md) | How long can tracking vertex degrees take? | Question | triangulations, flip distance, reconfiguration |
 | [MS000051](seeds/000/MS000051.md) | How light can a polynomial with a full square be? | Question | polynomials, convolution, stability, postage stamps |
 | [MS000052](seeds/000/MS000052.md) | Can four arrangements cover every last basis? | Question | linear algebra, Rota’s basis conjecture, coverings |
 | [MS000053](seeds/000/MS000053.md) | Can hidden coordinates erase the extra pattern? | Question | pattern complexity, finite abelian groups, roots of unity |
@@ -73,3 +72,4 @@ Each link leads to the original question and a dated argument. The answers below
 | [MS000032](seeds/000/MS000032.md) | How close to half is the third frequency? | No. A recursive family makes L⁴(1/2 − p₃) unbounded. |
 | [MS000033](seeds/000/MS000033.md) | How many shortest ways can two bases trade places? | No. Joining h copies gives (4h + 1)! / 3ʰ successes. |
 | [MS000041](seeds/000/MS000041.md) | Can two bases trade without reusing an order? | No. Even all 40,320 successes in rank nine fall short. |
+| [MS000050](seeds/000/MS000050.md) | How long can tracking vertex degrees take? | No. Some pairs force quadratically many distinct diagonals even though error one is feasible. |
