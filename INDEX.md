@@ -48,6 +48,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000057](seeds/000/MS000057.md) | How many signings can protect every even path? | Question | trees, discrepancy, mixed strategies |
 | [MS000058](seeds/000/MS000058.md) | Can repeated factors pay for rounding a cover? | Question | convex geometry, fractional covers, Hadwiger |
 | [MS000059](seeds/000/MS000059.md) | Do short cycles detect every change in the shuffle rate? | Question | Eulerian graphs, discrepancy, local convergence |
+| [MS000060](seeds/000/MS000060.md) | How many steps make the prefix sums spread out? | Question | discrepancy, Fourier analysis, arithmetic progressions |
 
 ## Answered
 
