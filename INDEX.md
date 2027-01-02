@@ -49,6 +49,7 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000059](seeds/000/MS000059.md) | Do short cycles detect every change in the shuffle rate? | Question | Eulerian graphs, discrepancy, local convergence |
 | [MS000060](seeds/000/MS000060.md) | How many steps make the prefix sums spread out? | Question | discrepancy, Fourier analysis, arithmetic progressions |
 | [MS000061](seeds/000/MS000061.md) | Can a fixed number of extreme distances force a smaller deletion budget? | Question | graphs, Hamming distance, resilience |
+| [MS000062](seeds/000/MS000062.md) | How many labelings look like a broadcast on a tree? | Question | graph limits, entropy, hypercontractivity |
 
 ## Answered
 
