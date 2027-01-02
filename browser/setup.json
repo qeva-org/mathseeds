@@ -120,5 +120,7 @@
 "MS000060":["Numbers","Prefix sums in a prime cycle","Signs,Counting,Probability,Prime parameter",[
 "p ≥ 3","p prime","g(0) = 0","Equal numbers of plus and minus signs at the nonzero residues modulo p","1 ≤ d","d < p","Read the signs at d, 2d, …, (p − 1)d","σ(d) is the population standard deviation of all p running sums including the initial zero","c > 0","c absolute","Natural logarithm"]],
 "MS000061":["Graphs","Extreme adjacency row distances","Deletion,Undirected",[
-"Simple undirected graph","vertices = n","vertices removed ≤ t","Include zero deletions","N surviving vertices","Fixed integer w","w ≥ 2","Hamming distance includes both endpoint columns","Require distances 0 through w and N − w through N","ε > 0","n sufficiently large"]]
+"Simple undirected graph","vertices = n","vertices removed ≤ t","Include zero deletions","N surviving vertices","Fixed integer w","w ≥ 2","Hamming distance includes both endpoint columns","Require distances 0 through w and N − w through N","ε > 0","n sufficiently large"]],
+"MS000062":["Graphs","Cubic bipartite graph sequence","Bipartite,Regularity,Probability",[
+"Simple graphs","Degree = 3","n vertices per side","n tends to infinity","All but o(n) balls are trees at each fixed radius","Fixed finite joint table P with positive marginals p and q","Bilinear bound with both exponents 3/2 for all nonnegative functions","One label per vertex from its side’s set","Integer radius R","R ≥ 1","δ > 0","Total variation from tree broadcast ≤ δ on each side","Rooted balls up to side- and label-preserving isomorphism"]]
 }
