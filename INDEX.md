@@ -44,7 +44,6 @@ These questions are being investigated. Earlier answers may exist.
 | [MS000054](seeds/000/MS000054.md) | What does doubling the cover budget buy? | Question | convex geometry, covering numbers, Hadwiger |
 | [MS000055](seeds/000/MS000055.md) | Can the two ends alone set the stamp constant? | Question | convolution, postage stamps, probability |
 | [MS000056](seeds/000/MS000056.md) | Can each trade be decoded before the next? | Question | matroids, symmetric exchange, online matching |
-| [MS000057](seeds/000/MS000057.md) | How many signings can protect every even path? | Question | trees, discrepancy, mixed strategies |
 | [MS000058](seeds/000/MS000058.md) | Can repeated factors pay for rounding a cover? | Question | convex geometry, fractional covers, Hadwiger |
 | [MS000059](seeds/000/MS000059.md) | Do short cycles detect every change in the shuffle rate? | Question | Eulerian graphs, discrepancy, local convergence |
 | [MS000060](seeds/000/MS000060.md) | How many steps make the prefix sums spread out? | Question | discrepancy, Fourier analysis, arithmetic progressions |
@@ -75,3 +74,4 @@ Each link leads to the original question and a dated argument. The answers below
 | [MS000033](seeds/000/MS000033.md) | How many shortest ways can two bases trade places? | No. Joining h copies gives (4h + 1)! / 3ʰ successes. |
 | [MS000041](seeds/000/MS000041.md) | Can two bases trade without reusing an order? | No. Even all 40,320 successes in rank nine fall short. |
 | [MS000050](seeds/000/MS000050.md) | How long can tracking vertex degrees take? | No. Some pairs force quadratically many distinct diagonals even though error one is feasible. |
+| [MS000057](seeds/000/MS000057.md) | How many signings can protect every even path? | No. Even with unequal probabilities the support can require more than any constant times log n. |
